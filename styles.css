@@ -111,35 +111,11 @@ main,
 }
 
 .profile {
-  display: grid;
-  grid-template-columns: minmax(0, 16rem) minmax(0, 40rem);
-  gap: 2.75rem;
-  align-items: start;
   padding: 2rem 0 1.8rem;
 }
 
 .profile-content {
-  grid-column: 2;
-  grid-row: 1;
-  padding-top: 0.55rem;
-}
-
-.profile-photo {
-  grid-column: 1;
-  grid-row: 1;
-  margin: 0;
-}
-
-.profile-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.profile-photo figcaption {
-  margin-top: 0.25rem;
-  color: var(--muted);
-  font-size: 0.78rem;
+  max-width: 40rem;
 }
 
 h1,
@@ -304,11 +280,6 @@ h3 {
   .section {
     scroll-margin-top: 0.75rem;
   }
-
-  .profile {
-    grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
-    gap: 1.3rem;
-  }
 }
 
 @media (max-width: 35rem) {
@@ -317,18 +288,7 @@ h3 {
   }
 
   .profile {
-    display: flex;
-    flex-direction: column;
     padding-top: 1.2rem;
-  }
-
-  .profile-content {
-    padding-top: 0;
-    width: 100%;
-  }
-
-  .profile-photo img {
-    width: 9rem;
   }
 
   h1 {
@@ -348,7 +308,6 @@ h3 {
 
 @media print {
   .site-header,
-  .profile-photo,
   .profile-links,
   .site-footer,
   .skip-link {
@@ -357,10 +316,6 @@ h3 {
 
   main {
     width: 100%;
-  }
-
-  .profile {
-    display: block;
   }
 
   .section {
