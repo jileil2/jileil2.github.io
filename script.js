@@ -1,7 +1,6 @@
-const toggle = document.querySelector(".nav-toggle");
-const nav = document.querySelector(".site-nav");
+const header = document.querySelector(".site-header");
 const year = document.querySelector("[data-year]");
-const navLinks = [...document.querySelectorAll(".site-nav a")];
+const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
 const sections = navLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
@@ -10,35 +9,28 @@ if (year) {
   year.textContent = new Date().getFullYear();
 }
 
-if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const isOpen = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!isOpen));
-    document.body.classList.toggle("nav-open", !isOpen);
-  });
-
-  nav.addEventListener("click", (event) => {
-    if (event.target.matches("a")) {
-      toggle.setAttribute("aria-expanded", "false");
-      document.body.classList.remove("nav-open");
-    }
-  });
-}
-
 const markActiveSection = () => {
-  const offset = window.scrollY + 140;
-  let activeId = "";
+  const headerBottom = Math.max(0, header.getBoundingClientRect().bottom);
+  const offset = headerBottom + 24;
+  let activeId = sections[0].id;
 
   for (const section of sections) {
-    if (section.offsetTop <= offset) {
+    if (section.getBoundingClientRect().top <= offset) {
       activeId = section.id;
     }
   }
 
   navLinks.forEach((link) => {
-    link.classList.toggle("is-active", link.getAttribute("href") === `#${activeId}`);
+    const isActive = link.hash === `#${activeId}`;
+    link.classList.toggle("is-active", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "location");
+    } else {
+      link.removeAttribute("aria-current");
+    }
   });
 };
 
 markActiveSection();
 window.addEventListener("scroll", markActiveSection, { passive: true });
+window.addEventListener("resize", markActiveSection);

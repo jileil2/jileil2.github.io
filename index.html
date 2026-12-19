@@ -52,43 +52,75 @@
 
     <header class="site-header" data-header>
       <a class="brand" href="#top" aria-label="Jilei Lin homepage">Jilei Lin</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="nav-toggle-line"></span>
-        <span class="nav-toggle-line"></span>
-        <span class="nav-toggle-line"></span>
-        <span class="sr-only">Menu</span>
-      </button>
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#top">Home</a>
+        <a href="#education">Education</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#software">Software</a>
-        <a href="#education">Education</a>
         <a href="#teaching">Teaching</a>
-        <a href="#experience">Experience</a>
-        <a href="#awards">Awards</a>
         <a href="cv.pdf">CV</a>
       </nav>
     </header>
 
     <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-content">
-          <h1 id="hero-title">Jilei Lin</h1>
+      <section class="profile" id="top" aria-labelledby="profile-title">
+        <div class="profile-content">
+          <h1 id="profile-title">Jilei Lin</h1>
           <p class="profile-title">
-            Postdoctoral Associate<br>
-            The University of Texas MD Anderson Cancer Center
+            <strong>Postdoctoral Associate</strong><br>
+            <a href="https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/bioinformatics-and-computational-biology.html">Department of Bioinformatics and Computational Biology</a><br>
+            The University of Texas MD Anderson Cancer Center<br>
+            Houston, TX
           </p>
-          <p class="hero-lede">
-            My research develops statistical methods for structured and heterogeneous data, with current work in
-            spatial transcriptomics, survival analysis, quantile regression, and transfer learning.
-          </p>
-          <div class="hero-actions" aria-label="Primary links">
-            <a class="button" href="cv.pdf">CV</a>
-            <a class="button" href="https://scholar.google.com/citations?hl=en&amp;user=t1AYAsYAAAAJ">Google Scholar</a>
-            <a class="button" href="https://github.com/jileil2">GitHub</a>
-            <a class="button" href="https://orcid.org/0000-0002-7147-9851">ORCID</a>
-            <a class="button" href="mailto:jileil2@gwmail.gwu.edu">Email</a>
-          </div>
+          <p><strong>Email</strong> <a href="mailto:jileil2@gwmail.gwu.edu">jileil2@gwmail.gwu.edu</a></p>
+          <nav class="profile-links" aria-label="Academic profiles">
+            <a href="cv.pdf">Curriculum Vitae</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=t1AYAsYAAAAJ">Google Scholar</a>
+            <a href="https://github.com/jileil2">GitHub</a>
+            <a href="https://orcid.org/0000-0002-7147-9851">ORCID</a>
+          </nav>
+        </div>
+        <figure class="profile-photo">
+          <img src="assets/md-anderson.jpg" alt="MD Anderson Cancer Center main building in Houston" width="500" height="716">
+          <figcaption><a href="https://commons.wikimedia.org/wiki/File:M._D._Anderson_Cancer_Center_Main_Building.jpg">Photo by Kenneth C. Zirkel</a> &middot; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education &amp; Training</h2>
+        <div class="section-body education-list">
+          <article>
+            <p class="date">2026&ndash;Present</p>
+            <div>
+              <h3>Postdoctoral Associate</h3>
+              <p>The University of Texas MD Anderson Cancer Center, Houston, TX.</p>
+              <p>Advisor: Dr. Wenyi Wang.</p>
+            </div>
+          </article>
+          <article>
+            <p class="date">2021&ndash;2026</p>
+            <div>
+              <h3>Ph.D. in Statistics</h3>
+              <p>The George Washington University, Washington, D.C.</p>
+              <p>Dissertation: <em>Quantile Regression for Spatial Data and Censored Data</em>.</p>
+              <p>Advisors: Dr. Huixia Judy Wang and Dr. Feifang Hu.</p>
+            </div>
+          </article>
+          <article>
+            <p class="date">2019&ndash;2021</p>
+            <div>
+              <h3>M.S. in Statistics</h3>
+              <p>University of Illinois Urbana-Champaign.</p>
+            </div>
+          </article>
+          <article>
+            <p class="date">2015&ndash;2019</p>
+            <div>
+              <h3>B.S. in Finance, summa cum laude</h3>
+              <p>Kean University.</p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -137,8 +169,9 @@
           <h3>Published and Accepted</h3>
           <article class="publication">
             <p class="pub-title">Smoothed Quantile Regression for Spatial Data</p>
-            <p>Jilei Lin, Huixia Judy Wang, Lily Wang, and Myungjin Kim. <em>Journal of Computational and Graphical Statistics</em>, 1–12, 2026.</p>
+            <p>Jilei Lin, Huixia Judy Wang, Lily Wang, and Myungjin Kim. <em>Journal of Computational and Graphical Statistics</em>, 35(4), 1628&ndash;1639, 2026.</p>
             <p class="pub-links">
+              <a href="https://doi.org/10.1080/10618600.2026.2635637" aria-label="DOI for Smoothed Quantile Regression for Spatial Data">DOI</a>
               <a href="https://github.com/jileil2/SQBiT">R package</a>
               <a href="https://www.dropbox.com/scl/fi/qrirg314lzpueq2x6qhms/SQBiT_poster.pdf?rlkey=eerq3krdf7iuav4voq1ixvsch&amp;st=6d8rg6rx&amp;dl=0">Poster</a>
               <a href="https://www.dropbox.com/scl/fi/udka67zh2t1ksket32qak/SQBiT.pdf?rlkey=m19stwr7of9konlue9i8g7i4j&amp;st=gg4aj3g5&amp;dl=0">Slides</a>
@@ -213,48 +246,6 @@
             <p>Interactive application for PFAS prediction and cost-sensitive screening.</p>
             <p class="pub-links"><a href="https://gc749h-jilei-lin.shinyapps.io/pfas-risk-screening/">Shiny app</a></p>
           </article>
-        </div>
-      </section>
-
-      <section class="section split education-section" id="education" aria-labelledby="education-title">
-        <div class="section-heading">
-          <h2 id="education-title">Education &amp; Training</h2>
-        </div>
-        <div class="section-body">
-          <div class="education-list">
-            <article>
-              <time>2026–Present</time>
-              <div>
-                <h3>Postdoctoral Associate</h3>
-                <p>Department of Bioinformatics &amp; Computational Biology</p>
-                <p>The University of Texas MD Anderson Cancer Center, Houston, TX.</p>
-                <p>Advisor: Dr. Wenyi Wang.</p>
-              </div>
-            </article>
-            <article>
-              <time>2021–2026</time>
-              <div>
-                <h3>Ph.D. in Statistics</h3>
-                <p>The George Washington University, Washington, D.C.</p>
-                <p>Dissertation: <em>Quantile Regression for Spatial Data and Censored Data</em>.</p>
-                <p>Advisors: Dr. Huixia Judy Wang and Dr. Feifang Hu.</p>
-              </div>
-            </article>
-            <article>
-              <time>2019–2021</time>
-              <div>
-                <h3>M.S. in Statistics</h3>
-                <p>University of Illinois Urbana-Champaign.</p>
-              </div>
-            </article>
-            <article>
-              <time>2015–2019</time>
-              <div>
-                <h3>B.S. in Finance, summa cum laude</h3>
-                <p>Kean University.</p>
-              </div>
-            </article>
-          </div>
         </div>
       </section>
 
